@@ -170,13 +170,13 @@ configured API address and port.
 ![Grafana Dashboard](docs/images/grafana-dashboard.jpg)
 
 ### Complex Query Results
-**Number of sensor subscriptions for a given user**
+#### 1. **Number of sensor subscriptions for a given user**
 ![Sensor count for user](docs/images/sensor-count-for-user.jpg)
 
-**Sensor types subscribed to by a user**
+#### 2. **Sensor types subscribed to by a user**
 ![Sensor types for user](docs/images/sensors-types-user.jpg)
 
-**Subscribed sensor details for a user**
+#### 3. **Subscribed sensor details for a user**
 ![Subscribed sensor details](docs/images/sensor-detail-for-user.png)
 
 ## Future Improvements
