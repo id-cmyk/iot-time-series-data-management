@@ -164,26 +164,20 @@ configured API address and port.
 ## Screenshots
 
 ### FastAPI Swagger UI and API Endpoints
-
-![FastAPI Swagger UI](docs/images/swagger-api.png)
+![FastAPI Swagger UI](docs/images/swagger-api.jpg)
 
 ### Grafana Sensor Data Visualization
-
-![Grafana Dashboard](docs/images/grafana-dashboard.png)
+![Grafana Dashboard](docs/images/grafana-dashboard.jpg)
 
 ### Complex Query Results
-
 **Number of sensor subscriptions for a given user**
-
-![Sensor count for user](docs/images/sensor_count_for_user.png)
+![Sensor count for user](docs/images/sensor-count-for-user.jpg)
 
 **Sensor types subscribed to by a user**
-
-![Sensor types for user](docs/images/sensors_types_user.png)
+![Sensor types for user](docs/images/sensors-types-user.jpg)
 
 **Subscribed sensor details for a user**
-
-![Subscribed sensor details](docs/images/sensor_detail_for_user.png)
+![Subscribed sensor details](docs/images/sensor-detail-for-user.png)
 
 ## Future Improvements
 
