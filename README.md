@@ -18,33 +18,6 @@ It combines a relational database for structured information with a
 time-series database for sensor measurements. FastAPI provides the REST
 API layer connecting these components.
 
-## Key Features
-| Feature | Description |
-|---|---|
-| **Sensor Management** | Create, retrieve, update, and delete sensor records. |
-| **Subscription Management** | Maintain relationships between users and their subscribed sensors. |
-| **Time-Series Storage** | Store sensor measurements in InfluxDB. |
-| **User-Specific Retrieval** | Retrieve sensor information and measurements based on user subscriptions. |
-| **Time-Range Queries** | Retrieve sensor measurements for configurable time intervals. |
-| **Data Aggregation** | Calculate mean sensor values over specified intervals using Flux queries. |
-| **API Authentication** | Protect FastAPI routes using HTTP Basic Authentication. |
-| **Data Visualization** | Visualize sensor measurements and database information using Grafana. |
-| **Containerized Deployment** | Run the application and supporting database services using Docker Compose. |
-
-## Technology Stack
-
-| Component | Technology |
-|---|---|
-| Backend API | Python, FastAPI |
-| Data Validation | Pydantic |
-| Relational Database | PostgreSQL |
-| Time-Series Database | InfluxDB |
-| Query Languages | SQL, Flux |
-| Connection Pooling | psycopg_pool |
-| Visualization | Grafana |
-| Containerization | Docker, Docker Compose |
-| Configuration | Environment variables, python-dotenv |
-
 ## System Architecture
 
 The following diagram illustrates the main components and how they interact.
@@ -105,6 +78,33 @@ The project includes queries for:
 3.  Retrieving sensor information associated with a particular user.
 4.  Retrieving sensor measurements over a specified time range.
 5.  Calculating mean sensor values over configurable intervals.
+
+## Key Features
+| Feature | Description |
+|---|---|
+| **Sensor Management** | Create, retrieve, update, and delete sensor records. |
+| **Subscription Management** | Maintain relationships between users and their subscribed sensors. |
+| **Time-Series Storage** | Store sensor measurements in InfluxDB. |
+| **User-Specific Retrieval** | Retrieve sensor information and measurements based on user subscriptions. |
+| **Time-Range Queries** | Retrieve sensor measurements for configurable time intervals. |
+| **Data Aggregation** | Calculate mean sensor values over specified intervals using Flux queries. |
+| **API Authentication** | Protect FastAPI routes using HTTP Basic Authentication. |
+| **Data Visualization** | Visualize sensor measurements and database information using Grafana. |
+| **Containerized Deployment** | Run the application and supporting database services using Docker Compose. |
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Backend API | Python, FastAPI |
+| Data Validation | Pydantic |
+| Relational Database | PostgreSQL |
+| Time-Series Database | InfluxDB |
+| Query Languages | SQL, Flux |
+| Connection Pooling | psycopg_pool |
+| Visualization | Grafana |
+| Containerization | Docker, Docker Compose |
+| Configuration | Environment variables, python-dotenv |
 
 ## Project Setup
 ### Prerequisites
