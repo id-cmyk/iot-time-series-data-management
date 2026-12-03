@@ -19,38 +19,31 @@ time-series database for sensor measurements. FastAPI provides the REST
 API layer connecting these components.
 
 ## Key Features
-
--   **Sensor Management:** Create, retrieve, update, and delete sensor
-    records.
--   **Subscription Management:** Maintain relationships between users
-    and their subscribed sensors.
--   **Time-Series Storage:** Store sensor measurements in InfluxDB.
--   **User-Specific Retrieval:** Retrieve sensor information and
-    measurements based on user subscriptions.
--   **Time-Range Queries:** Retrieve sensor measurements for
-    configurable time intervals.
--   **Data Aggregation:** Calculate mean sensor values over specified
-    intervals using Flux queries.
--   **API Authentication:** Protect FastAPI routes using HTTP Basic
-    Authentication.
--   **Data Visualization:** Visualize sensor measurements and database
-    information using Grafana.
--   **Containerized Deployment:** Run the application and supporting
-    database services using Docker Compose.
+| Feature | Description |
+|---|---|
+| **Sensor Management** | Create, retrieve, update, and delete sensor records. |
+| **Subscription Management** | Maintain relationships between users and their subscribed sensors. |
+| **Time-Series Storage** | Store sensor measurements in InfluxDB. |
+| **User-Specific Retrieval** | Retrieve sensor information and measurements based on user subscriptions. |
+| **Time-Range Queries** | Retrieve sensor measurements for configurable time intervals. |
+| **Data Aggregation** | Calculate mean sensor values over specified intervals using Flux queries. |
+| **API Authentication** | Protect FastAPI routes using HTTP Basic Authentication. |
+| **Data Visualization** | Visualize sensor measurements and database information using Grafana. |
+| **Containerized Deployment** | Run the application and supporting database services using Docker Compose. |
 
 ## Technology Stack
 
-  Component              Technology
-  ---------------------- --------------------------------------
-  Backend API            Python, FastAPI
-  Data Validation        Pydantic
-  Relational Database    PostgreSQL
-  Time-Series Database   InfluxDB
-  Query Languages        SQL, Flux
-  Connection Pooling     psycopg_pool
-  Visualization          Grafana
-  Containerization       Docker, Docker Compose
-  Configuration          Environment variables, python-dotenv
+| Component | Technology |
+|---|---|
+| Backend API | Python, FastAPI |
+| Data Validation | Pydantic |
+| Relational Database | PostgreSQL |
+| Time-Series Database | InfluxDB |
+| Query Languages | SQL, Flux |
+| Connection Pooling | psycopg_pool |
+| Visualization | Grafana |
+| Containerization | Docker, Docker Compose |
+| Configuration | Environment variables, python-dotenv |
 
 ## System Architecture
 
@@ -97,9 +90,6 @@ for monitoring and validation.
 
 ## Database Design
 
-The application combines relational data management with time-series
-data storage.
-
 -   PostgreSQL manages structured entities and subscription
     relationships.
 -   InfluxDB stores time-series measurements.
@@ -109,7 +99,6 @@ data storage.
 ## Implemented Queries
 
 The project includes queries for:
-
 1.  Retrieving sensor measurements associated with a specific user
     through their subscriptions.
 2.  Counting the number of sensors associated with a specific house.
@@ -118,7 +107,6 @@ The project includes queries for:
 5.  Calculating mean sensor values over configurable intervals.
 
 ## Project Setup
-
 ### Prerequisites
 
 -   Python
@@ -128,7 +116,7 @@ The project includes queries for:
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/YOUR_USERNAME/iot-time-series-data-management.git
+git clone https://github.com/id-cmyk/iot-time-series-data-management.git
 cd iot-time-series-data-management
 ```
 
@@ -143,9 +131,6 @@ Copy-Item .env.example .env
 Update the environment variables with your local database credentials
 and connection settings.
 
-**Important:** The `.env` file contains local credentials and should
-never be committed to GitHub.
-
 ### 3. Install Python dependencies
 
 ``` powershell
@@ -156,7 +141,7 @@ python -m pip install -r requirements.txt
 
 ### 4. Start the services
 
-Run Docker Compose:
+Run Docker Compose in Docker desktop:
 
 ``` powershell
 docker compose up -d --build
@@ -167,8 +152,7 @@ docker compose up -d --build
 Once the containers are running, access the services using the host
 ports configured in `docker-compose.yml`.
 
-The original project report lists these ports:
-
+The original project used these ports. Customize it for your personal setup:
 -   InfluxDB: `8086`
 -   PostgreSQL: `5432`
 -   Grafana: `8000`
@@ -179,29 +163,40 @@ configured API address and port.
 
 ## Screenshots
 
-Add screenshots of the following components when available:
+### FastAPI Swagger UI and API Endpoints
 
--   FastAPI Swagger UI and API endpoints
--   Grafana sensor data visualization
--   PostgreSQL database structure
--   InfluxDB measurement data
+![FastAPI Swagger UI](docs/images/swagger-api.png)
+
+### Grafana Sensor Data Visualization
+
+![Grafana Dashboard](docs/images/grafana-dashboard.png)
+
+### Complex Query Results
+
+**Number of sensor subscriptions for a given user**
+
+![Sensor count for user](docs/images/sensor_count_for_user.png)
+
+**Sensor types subscribed to by a user**
+
+![Sensor types for user](docs/images/sensors_types_user.png)
+
+**Subscribed sensor details for a user**
+
+![Subscribed sensor details](docs/images/sensor_detail_for_user.png)
 
 ## Future Improvements
 
 The following improvements were identified during the project:
-
 -   Integrating Redis caching to improve data retrieval performance.
 -   Implementing threshold-based alerts for subscribed sensor values.
-
 These are proposed future improvements and are not part of the
 documented implemented functionality.
 
 ## Project Context
-
 Developed as an individual work package for the *Modern Databases &
 NoSQL* course at OTH Amberg-Weiden.
 
 **Author:** Ishara Dissanayake
-
 **Project Report:** *Time-Series Data Management System for Sensor
 Subscriptions* (January 2024)
